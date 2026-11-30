@@ -64,11 +64,29 @@ export const skills = [
 
 export const education = [
   {
-    degree: "Bachelor of Science in Computer Science",
-    school: "University — add your institution name",
-    period: "Currently pursuing",
+    degree: "Bachelor of Science (B.S.) in Computer Science",
+    school: "Iqra University",
+    period: "2022 – Present",
     details:
       "Focus on object-oriented programming, AI/ML, NLP, data analytics and application development.",
+  },
+  {
+    degree: "Diploma of Associate Engineer (DAE) in Software Engineering",
+    school: "Aligarh Institute of Technology",
+    period: "2019 – 2022",
+    details: "Completed diploma in software engineering.",
+  },
+  {
+    degree: "Digital Media Certificate",
+    school: "Google Career Certificates",
+    period: "2020",
+    details: "Professional certificate focused on digital media skills.",
+  },
+  {
+    degree: "Matriculation (Computer Science)",
+    school: "Little Hearts School",
+    period: "2018",
+    details: "Completed matriculation with Computer Science.",
   },
 ];
 
